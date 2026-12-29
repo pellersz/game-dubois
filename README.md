@@ -17,3 +17,10 @@ To additionally load with custom ram, use the "-r" flag and specify the path aft
 To start in cpu debug mode, use the "-d" flag.
 
 ex: `game\_boi -c "rom\_path" -r "custom\_ram_path" -d` (this command will open the rom at rom\_path, loaded with the ram at custom\_ram_path in debug mode)
+
+Example of running a gameboy rom:
+
+
+https://github.com/user-attachments/assets/f136ba55-6522-426a-8763-0a4e0f29d1c8
+
+
